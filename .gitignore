@@ -1,0 +1,7 @@
+*.exe
+huff
+*.huff
+*.out
+__pycache__/
+*.pyc
+results.json
